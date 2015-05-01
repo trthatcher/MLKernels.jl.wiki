@@ -11,7 +11,7 @@
   - [ ] ~~Efficient computation of weighted squared norms/scalar products~~
   - [ ] Efficient computation of kernel derivatives
   - [ ] Efficient computation of weighted gramians
-  - [ ] Kernel matrix approximation (this should be last and it's not a hurry)
+  - [ ] Efficient kernel matrix approximation (this should be last and it's not a hurry)
   
 ## Optimisation Strategies
 - Will add some here
