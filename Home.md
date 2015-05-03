@@ -30,4 +30,5 @@
 - ...
 - more?
 
-## [LaTeX Notes](https://github.com/trthatcher/MLKernels.jl/blob/development/devdoc/Kernel.pdf)
+## Notes
+- [LaTeX Notes](https://github.com/trthatcher/MLKernels.jl/blob/development/devdoc/Kernel.pdf)
