@@ -29,3 +29,5 @@
 - Don't construct intermediate objects (vectors, matrices) inside loops - this leads to a lot of memory allocation and then the GC slows everything down. Instead, need to write functions such that everything is done in-place.
 - ...
 - more?
+
+## [LaTeX Notes](https://github.com/trthatcher/MLKernels.jl/blob/development/devdoc/Kernel.pdf)
