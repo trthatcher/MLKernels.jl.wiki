@@ -24,6 +24,10 @@
   - [ ] Efficient computation of kernel derivatives
   - [ ] Efficient computation of weighted gramians
   - [ ] Efficient kernel matrix approximation (this should be last and it's not a hurry)
+
+## Style Guide
+- First derivatives are named using the pattern *function*_d\* and second derivatives *function*_d\*d\*. For example, kernel_dxdy. Since the name of a function does not change when it is differentiated with respect to a variable, it is redundant to write something like '*function*_d*function*_dxdy'
+- Line lengths are variable - aim to keep lines of code under 80 characters but allow the definition of a function to be as long as needed as julia often has long function names/definitions
   
 ## Optimisation Strategies
 - Don't construct intermediate objects (vectors, matrices) inside loops - this leads to a lot of memory allocation and then the GC slows everything down. Instead, need to write functions such that everything is done in-place.
