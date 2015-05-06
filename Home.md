@@ -31,7 +31,9 @@
   
 ## Optimisation Strategies
 - Don't construct intermediate objects (vectors, matrices) inside loops - this leads to a lot of memory allocation and then the GC slows everything down. Instead, need to write functions such that everything is done in-place.
-- ...
+- When scanning an array, ensure that the innermost loop corresponds to the leftmost index when accessing an array - Julia's arrays are in column-major order
+- When a function contains two or more loops in succession (not composition) or some set-up code, try to break these into separate functions
+- Avoid operating on multiple arrays at once in Julia (eg. attempt to use BLAS where possible)
 - more?
 
 ## Notes
