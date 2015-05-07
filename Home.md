@@ -2,8 +2,13 @@
 - Kernels
   - [ ] Add Kernels
     - [ ] Periodic kernel: `exp(-2sin(π*(x-y)/k.p)^2 / k.ell^2)`
-    - [ ] Automatic Relevance Determination Kernel: one for each euclidean distance and scalar product kernel - can we implement this orthogonal to the scalar kernelize()?
-      - [ ] Derivatives w.r.t. elements of the weight vector
+    - [ ] Automatic Relevance Determination Kernel: one for each euclidean distance and scalar product kernel
+      - [X] kernel
+      - [X] kernel_dx, kernel_dy
+      - [ ] kernel_dxdy
+      - [ ] kernel_dp: derivatives w.r.t. elements of the weight vector
+      - [ ] fast kernelmatrix[_dx,_dy,_dxdy]() methods
+      - [ ] test coverage
   - [ ] Expand derivatives to the other kernels
     - [ ] Laplacian Kernel
     - [ ] Rational Quadratic Kernel
