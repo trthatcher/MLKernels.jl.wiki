@@ -27,7 +27,7 @@
   - [X] Efficient computation of weighted squared norms/scalar products
     - [ ] Efficient computation of derivatives w.r.t. the weights
   - [ ] Efficient computation of kernel derivatives
-  - [ ] Efficient computation of weighted gramians
+  - [X] Efficient computation of weighted gramians
   - [ ] Efficient kernel matrix approximation (this should be last and it's not a hurry)
 
 ## Style Guide
