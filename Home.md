@@ -10,14 +10,14 @@
       - [ ] fast kernelmatrix[_dx,_dy,_dxdy]() methods
       - [ ] test coverage
   - [ ] Expand derivatives to the other kernels
-    - [ ] Laplacian Kernel
-    - [ ] Rational Quadratic Kernel
-    - [ ] Multi-Quadratic Kernel
-    - [ ] Inverse Multi-Quadratic Kernel
-    - [ ] Power Kernel
-    - [ ] Log Kernel
-    - [ ] Linear Kernel
-    - [ ] Polynomial Kernel
+    - [X] Laplacian Kernel
+    - [X] Rational Quadratic Kernel
+    - [X] Multi-Quadratic Kernel
+    - [X] Inverse Multi-Quadratic Kernel
+    - [X] Power Kernel
+    - [X] Log Kernel
+    - [X] Linear Kernel
+    - [X] Polynomial Kernel
     - [ ] Sigmoid Kernel
     - [ ] Mercer Sigmoid Kernel
   - [ ] Composites of composite kernels
