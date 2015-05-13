@@ -1,7 +1,8 @@
 ## Outstanding Features
 - Kernels
   - [ ] Add Kernels
-    - [ ] Periodic kernel: `exp(-2sin(π*(x-y)/k.p)^2 / k.ell^2)`
+    - [X] Periodic kernel: `exp(-2sin(π*(x-y)/k.p)^2 / k.ell^2)`
+      - [ ] improve numeric accuracy - kernel_dxdy and kernel_dp tests don't run through entirely
     - [ ] Automatic Relevance Determination Kernel: one for each euclidean distance and scalar product kernel
       - [X] kernel, kernel_dx, kernel_dy
       - [ ] kernel_dxdy
