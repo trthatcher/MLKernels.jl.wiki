@@ -3,23 +3,12 @@
   - [ ] Add Kernels
     - [ ] Periodic kernel: `exp(-2sin(π*(x-y)/k.p)^2 / k.ell^2)`
     - [ ] Automatic Relevance Determination Kernel: one for each euclidean distance and scalar product kernel
-      - [X] kernel
-      - [X] kernel_dx, kernel_dy
+      - [X] kernel, kernel_dx, kernel_dy
       - [ ] kernel_dxdy
       - [ ] kernel_dp: derivatives w.r.t. elements of the weight vector
-      - [ ] fast kernelmatrix[_dx,_dy,_dxdy]() methods
+      - [ ] fast kernelmatrix_dx,_dy,_dxdy() methods
       - [ ] test coverage
-  - [ ] Expand derivatives to the other kernels
-    - [X] Laplacian Kernel
-    - [X] Rational Quadratic Kernel
-    - [X] Multi-Quadratic Kernel
-    - [X] Inverse Multi-Quadratic Kernel
-    - [X] Power Kernel
-    - [X] Log Kernel
-    - [X] Linear Kernel
-    - [X] Polynomial Kernel
-    - [ ] Sigmoid Kernel
-    - [ ] Mercer Sigmoid Kernel
+  - [X] Expand derivatives to the other kernels
   - [ ] Composites of composite kernels
     - [ ] Derivatives w.r.t. parameters of subkernels
 
